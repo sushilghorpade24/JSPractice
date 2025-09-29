@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let str="sushil";
+        let newStr=[];
+        let count=0;
+
+        for(let i=0;i<=str.length;i++){
+            let found=false;
+            for(let j=0;j<=newStr.length;j++){
+                if(str[i]===newStr[j]){
+                    found=true;
+                    break;
+                }
+            }
+            if(!found){
+                newStr[count]=str[i];
+                count++;
+            }
+        }
+
+        console.log(count);
+        // console.log(newStr)
+    </script>
+
+
+<script>
+    let name="sushil";
+    let newName="";
+
+    for(let i=0;i<=name.length;i++){
+        const code=name.charCodeAt(i);
+
+        if(code>=97 && code <=122){
+            newName+=String.fromCharCode(code-32);
+        }
+    }
+    console.log(newName);
+</script>
+</body>
+</html>

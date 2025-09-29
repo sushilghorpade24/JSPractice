@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filter</title>
+</head>
+
+<body>
+    <script>
+        const array = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+        let DivisibleBy2 = array.filter((m) => m % 2 == 0);
+        console.log(DivisibleBy2)
+    </script>
+    <!-- //7️⃣ Filter prime numbers -->
+    <script>
+        const numbers = [2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+        function isPrime(num) {
+            if (num < 2) return false;
+            for (let i = 2; i <= Math.sqrt(num); i++) {
+                if (num % i === 0) return false;
+            }
+            return true;
+        }
+
+        const primes = numbers.filter(isPrime);
+        console.log(primes); // [2, 3, 5, 7]
+
+    </script>
+    <!-- Filter unique values (using indexOf) -->
+
+    <script>
+        const numbers1 = [1, 2, 2, 3, 4, 4, 5];
+        const uniqueNumbers = numbers.filter((value, index, self) => self.indexOf(value) === index);
+        console.log(uniqueNumbers); // [1, 2, 3, 4, 5]
+
+    </script>
+
+    <!-- 5️⃣ Filter objects by property -->
+
+    <script>
+        const people = [
+            { name: 'Alice', age: 25 },
+            { name: 'Bob', age: 17 },
+            { name: 'Charlie', age: 30 }
+        ];
+
+        const adults = people.filter(person => person.age >= 18);
+        console.log(adults);
+        // [{ name: 'Alice', age: 25 }, { name: 'Charlie', age: 30 }]
+
+    </script>
+</body>
+
+</html>

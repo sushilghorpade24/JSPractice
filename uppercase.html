@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        function toUpperCaseManual(str) {
+    let result = "";
+
+    for (let i = 0; i < str.length; i++) {
+        let code = str.charCodeAt(i);
+
+        // if char is lowercase (a-z)
+        if (code >= 97 && code <= 122) {
+            result += String.fromCharCode(code - 32);
+        } else {
+            // leave other chars unchanged
+            result += str[i];
+        }
+    }
+
+    return result;
+}
+
+// Example
+let text = "Hello Sushil";
+console.log(toUpperCaseManual(text)); // "HELLO SUSHIL"
+
+    </script>
+</body>
+</html>

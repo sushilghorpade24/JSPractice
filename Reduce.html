@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reduce</title>
+</head>
+
+<body>
+    <script>
+        //Product of array 
+        const numbers = [1, 2, 3, 4, 5];
+        const product = numbers.reduce((acc, curr) => acc * curr, 1);
+        console.log(product); // 120
+
+    </script>
+
+    <script>
+        //maximum through reduce
+        const numbers1 = [10, 5, 20, 8];
+        const max = numbers1.reduce((acc, curr) => (curr > acc ? curr : acc), numbers[0]);
+        console.log(max); // 201
+
+    </script>
+
+    <script>
+        // Flatten an array of arrays
+        const arrays = [[1, 2], [3, 4], [5, 6]];
+        const flattened = arrays.reduce((acc, curr) => acc.concat(curr), []);
+        console.log(flattened); // [1, 2, 3, 4, 5, 6]
+
+    </script>
+
+
+
+    <script>
+        //7️⃣ Convert array of objects to a single object
+        const people = [
+            { id: 1, name: 'Alice' },
+            { id: 2, name: 'Bob' },
+        ];
+        const peopleObj = people.reduce((acc, person) => {
+            acc[person.id] = person.name;
+            return acc;
+        }, {});
+        console.log(peopleObj); // { 1: 'Alice', 2: 'Bob' }
+
+    </script>
+
+    <script>
+        const numbers2 = [1, 2, 2, 3, 4, 4, 5];
+        const unique = numbers2.reduce((acc, curr) => {
+            if (!acc.includes(curr)) acc.push(curr);
+            return acc;
+        }, []);
+        console.log(unique); // [1, 2, 3, 4, 5]
+
+    </script>
+
+    <script>
+        const array=[1,2,3,4,5,2,3,4,5];
+        const unique1=array.reduce((acc,curr)=>{
+            if(!acc.includes(curr)) acc.push(curr);
+            return acc;
+        },[]);
+
+        console.log(array)
+    </script>
+</body>
+
+</html>

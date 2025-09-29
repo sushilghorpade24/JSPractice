@@ -1,0 +1,14 @@
+console.log("==============Number Pyramid==============");
+
+let num=5;
+
+for(let i=1;i<=num;i++){
+    let row="";
+// space addition for secounf for loop
+for(let j=1;j<=num-i;j++){
+    row+=" "
+}
+
+for(let k=1;k<=i;k++) row+=i+" ";
+console.log(row);
+}

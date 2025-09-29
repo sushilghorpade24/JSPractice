@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logic for Getting Unique string element Count
+    </title>
+</head>
+
+<body>
+
+
+
+    <script>
+        let str = "Hello Sushil";
+        let uniqueChars = [];
+        let count = 0;
+        let DuplicateCount = 0;
+
+        for (let i = 0; i < str.length; i++) {
+            let found = false;
+
+            // check if char already exists in uniqueChars
+            for (let j = 0; j < uniqueChars.length; j++) {
+                if (str[i] === uniqueChars[j]) {
+                    found = true;
+                    break;
+                }
+            }
+
+            // if not found, it's a unique character
+            if (!found) {
+                uniqueChars[count] = str[i]; // store in unique array
+                count++;
+            } else {
+                DuplicateCount++;
+            }
+        }
+        let newStr="";
+        for (let i = str.length-1; i >= 0; i--) {
+            newStr += str[i];
+
+        }
+        console.log("Reversed String:", newStr);
+        // let str = "HelloSushil";
+        // let uniqueChars = [];
+        // let count = 0;
+        // let DuplicateCount = 0;
+
+        // for (let i = 0; i < str.length; i++) {
+        //     if (uniqueChars.indexOf(str[i]) === -1) {
+        //         uniqueChars[count] = str[i]; // store in unique array
+        //         count++;
+        //         // if(str[i]===uniqueChars[i]){
+
+        //         //     uniqueChars[count] = str[i]; // store in unique array
+        //         //     uniqueChars=[str[i]];
+        //             console.log(uniqueChars);
+        //         //     count++;
+        //     } else {
+        //         DuplicateCount++;
+        //     }
+        // }
+
+        console.log("Unique characters:", uniqueChars);
+        console.log("Unique count:", count);
+        console.log("Unique Duplicates:", DuplicateCount);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min In Array</title>
+</head>
+
+<body>
+
+    <script>
+        const Array = [1, 2, 3, 40, 40, 50];
+        let Min = Array[0];
+        for (let i = 1; i < Array.length; i++) {
+            if (Array[i] < Min) {
+                Min = Array[i];
+
+            }
+        }
+        console.log(Min)
+    </script>
+
+    <script>
+        const numbers = [10, 5, 20, 8];
+        const min = numbers.reduce((acc, curr) => (curr < acc ? curr : acc), numbers[0]);
+        console.log(min); // 5
+
+    </script>
+
+</body>
+
+</html>

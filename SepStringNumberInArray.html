@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        const a = ["a", 1, "b", 2, "c", 3];
+
+        // Separate strings
+        const strings = a.filter(x => typeof x === "string");
+
+        // Separate numbers
+        const numbers = a.filter(x => typeof x === "number");
+
+        console.log("Strings:", strings);
+        console.log("Numbers:", numbers);
+
+    </script>
+</body>
+
+</html>
